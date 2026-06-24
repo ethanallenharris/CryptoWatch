@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">CryptoWatch</string>
+    <string name="coins_bottom_menu">Coins</string>
+    <string name="account_bottom_menu">Account</string>
+    <string name="favourite_bottom_menu">Favourites</string>
+    <string name="settings_bottom_menu">Settings</string>
+    <string name="friends_bottom_menu">Friends</string>
+    <string name="logo_alt_text">Crypto Watch Logo</string>
+    <string name="username_login">Username</string>
+    <string name="password_login">Password</string>
+    <string name="login">login</string>
+    <string name="register_text">No account? Register here</string>
+    <string name="ThreeHr">3hr</string>
+    <string name="TwentyFourHr">24hr</string>
+    <string name="SevenDay">7d</string>
+    <string name="fav_coin_text">It appears you have not got any favourited coins, navigate to the "coins" page and swipe left to favourite a coin and swipe right to un-favourite a coin. You can also un-favourite a coin here by swiping left</string>
+    <string name="settingsSwitch">Allow friends to see favourite coins</string>
+
+
+</resources>

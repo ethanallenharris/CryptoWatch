@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/coins"
+        android:enabled="true"
+        android:icon="@drawable/ic_coin_icon"
+        android:title="@string/coins_bottom_menu" />
+    <item
+        android:id="@+id/favourite"
+        android:enabled="true"
+        android:icon="@drawable/ic_star_icon"
+        android:title="@string/favourite_bottom_menu" />
+    <item
+        android:id="@+id/friends"
+        android:enabled="true"
+        android:icon="@drawable/ic_person_icon"
+        android:title="@string/friends_bottom_menu" />
+    <item
+        android:id="@+id/settings"
+        android:enabled="true"
+        android:icon="@drawable/ic_settings_icon"
+        android:title="@string/settings_bottom_menu" />
+</menu>
